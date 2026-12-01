@@ -26,4 +26,4 @@ Claude Code: save it as ~/.claude/skills/accuracy-first/SKILL.md.
 Claude app: add it as a custom skill in your Claude settings.
 License
 
-## Free to use, copy and change.
+Free to use, copy and change.
